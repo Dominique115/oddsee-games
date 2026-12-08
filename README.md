@@ -1,5 +1,7 @@
 # Oddsee Minigames
 
+ https://dominique115.github.io/oddsee-games/
+
 A lightweight static hub for the Oddsee minigames. The game catalog and category
 filters live in `games.js`. Cards use optional thumbnails from `assets/` and
 fall back to built-in emoji artwork, so no build step is needed.
