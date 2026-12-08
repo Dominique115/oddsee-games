@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#e7edf3" />
+    <meta
+      name="description"
+      content="Pick a game and jump into the Oddsee minigame hub."
+    />
+    <title>Oddsee Minigames</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="games.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="site-header">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">✦</span>
+          <div>
+            <p class="eyebrow">ODDSEE ARCADE</p>
+            <h1>Minigames</h1>
+          </div>
+        </div>
+      </header>
+
+      <nav
+        class="category-bar"
+        id="categoryBar"
+        aria-label="Filter games by category"
+      ></nav>
+
+      <main class="board">
+        <div class="board-heading">
+          <div>
+            <p class="eyebrow">YOUR NEXT ADVENTURE</p>
+            <h2>Choose a game</h2>
+          </div>
+          <p class="board-note">Little games, lots of fun.</p>
+        </div>
+        <div class="game-grid" id="gameGrid" aria-live="polite"></div>
+      </main>
+      <footer class="site-footer">
+        Made for curious minds <span aria-hidden="true">✦</span>
+      </footer>
+    </div>
+  </body>
+</html>
