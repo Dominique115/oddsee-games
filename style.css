@@ -381,3 +381,16 @@ h1 {
     transition-duration: 0.01ms !important;
   }
 }
+
+#gameSearch {
+  width: min(100%, 20rem);
+  padding: 10px 14px;
+  border: 1px solid #aab5c4;
+  border-radius: 12px;
+  font: inherit;
+}
+@media (max-width: 680px) {
+  .board-heading { align-items: flex-start; flex-direction: column; gap: 12px; }
+}
+
+.game-number { display: block; margin-bottom: 4px; color: #59677b; font-variant-numeric: tabular-nums; }
