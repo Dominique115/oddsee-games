@@ -3,9 +3,12 @@ let activeCategory = "all";
 const categoryBar = document.getElementById("categoryBar");
 const gameGrid = document.getElementById("gameGrid");
 
+const search = document.getElementById("gameSearch");
+search.addEventListener("input", renderGames);
+
 function getCategoryCount(categoryId) {
   if (categoryId === "all") return GAMES.length;
-  return GAMES.filter((game) => game.category === categoryId).length;
+  return GAMES.filter((game) => game.userTested === true).length;
 }
 
 function renderTabs() {
@@ -72,7 +75,7 @@ function createGameCard(game) {
   card.href = game.url;
   card.target = "_blank";
   card.rel = "noopener noreferrer";
-  card.setAttribute("aria-label", `Play ${game.title}, ${game.players}`);
+  card.setAttribute("aria-label", `Play ${game.title}`);
 
   const thumb = document.createElement("div");
   thumb.className = "card-thumb";
@@ -101,7 +104,7 @@ function createGameCard(game) {
   dash.style.backgroundColor = game.accent || "#4a89e8";
   dash.setAttribute("aria-hidden", "true");
   const players = document.createElement("span");
-  players.textContent = game.players;
+  players.textContent = game.players || 'Play game ↗';
   meta.append(dash, players);
   info.append(title, meta);
 
@@ -110,16 +113,17 @@ function createGameCard(game) {
 }
 
 function renderGames() {
-  const filteredGames =
-    activeCategory === "all"
-      ? GAMES
-      : GAMES.filter((game) => game.category === activeCategory);
+  const query = search.value.trim().toLowerCase().split(/\s+/);
+  const filteredGames = GAMES.filter((game) => {
+    const terms = [game.title, game.id.replaceAll("-", " "), game.keywords || ""].join(" ").toLowerCase();
+    return (activeCategory === "all" || game.userTested === true) && query.every((word) => terms.includes(word));
+  });
 
   gameGrid.replaceChildren();
   if (filteredGames.length === 0) {
     const emptyState = document.createElement("p");
     emptyState.className = "empty-state";
-    emptyState.textContent = "No games here yet — more coming soon!";
+    emptyState.textContent = "No matching games. Try another search or select All.";
     gameGrid.append(emptyState);
     return;
   }
