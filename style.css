@@ -392,3 +392,5 @@ h1 {
 @media (max-width: 680px) {
   .board-heading { align-items: flex-start; flex-direction: column; gap: 12px; }
 }
+
+.game-number { display: block; margin-bottom: 4px; color: #59677b; font-variant-numeric: tabular-nums; }

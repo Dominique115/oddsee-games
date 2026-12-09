@@ -106,7 +106,11 @@ function createGameCard(game) {
   const players = document.createElement("span");
   players.textContent = game.players || 'Play game ↗';
   meta.append(dash, players);
-  info.append(title, meta);
+  const number = document.createElement("small");
+  number.className = "game-number";
+  number.textContent = "#" + String(game.number).padStart(3, "0");
+  card.setAttribute("aria-label", number.textContent + " Play " + game.title);
+  info.append(number, title, meta);
 
   card.append(thumb, info);
   return card;
@@ -115,6 +119,9 @@ function createGameCard(game) {
 function renderGames() {
   const query = search.value.trim().toLowerCase().split(/\s+/);
   const filteredGames = GAMES.filter((game) => {
+    if (/^#?\d+$/.test(search.value.trim())) {
+      return (activeCategory === "all" || game.userTested === true) && game.number === Number(search.value.trim().replace("#", ""));
+    }
     const terms = [game.title, game.id.replaceAll("-", " "), game.keywords || ""].join(" ").toLowerCase();
     return (activeCategory === "all" || game.userTested === true) && query.every((word) => terms.includes(word));
   });

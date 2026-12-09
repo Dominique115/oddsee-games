@@ -4,8 +4,10 @@ const CATEGORIES = [
   { id: "tested", label: "User tested", icon: "✓" },
 ];
 
+// Numbers are permanent. Assign the next unused number when adding a game.
 const GAMES = [
   {
+    "number": 1,
     "id": "pip-kitchen",
     "title": "Pip's Kitchen",
     "url": "https://tellpop.pages.dev/pip-kitchen/",
@@ -16,218 +18,255 @@ const GAMES = [
     "userTested": true
   },
   {
+    "number": 2,
+    "id": "maker-space",
+    "title": "Maker Space Game",
+    "url": "https://tellpop.pages.dev/maker-space/",
+    "emoji": "🪞",
+    "image": "assets/makerspace-game.png",
+    "players": "1 player",
+    "keywords": "创客空间 makerspace"
+  },
+  {
+    "number": 3,
     "id": "atom-blocks",
     "title": "Atom Blocks",
     "url": "https://tellpop.pages.dev/atom-blocks/",
     "emoji": "⚛️"
   },
   {
+    "number": 4,
     "id": "black-hole-detective",
     "title": "Black Hole Detective",
     "url": "https://tellpop.pages.dev/black-hole-detective/",
     "emoji": "🔭"
   },
   {
+    "number": 5,
     "id": "chalk-hopscotch",
     "title": "粉笔跳房子",
     "url": "https://tellpop.pages.dev/chalk-hopscotch/",
     "emoji": "🖍️"
   },
   {
+    "number": 6,
     "id": "chord-moods",
     "title": "Chord Moods",
     "url": "https://tellpop.pages.dev/chord-moods/",
     "emoji": "🎵"
   },
   {
+    "number": 7,
     "id": "code-with-bolt",
     "title": "Code with Bolt",
     "url": "https://tellpop.pages.dev/code-with-bolt/",
     "emoji": "🤖"
   },
   {
+    "number": 8,
     "id": "coin-and-dice-world-tour",
     "title": "Coin & Dice World Tour",
     "url": "https://tellpop.pages.dev/coin-and-dice-world-tour/",
     "emoji": "🎲"
   },
   {
+    "number": 9,
     "id": "eight-arcminutes",
     "title": "Eight Arcminutes",
     "url": "https://tellpop.pages.dev/eight-arcminutes/",
     "emoji": "🔭"
   },
   {
+    "number": 10,
     "id": "evidence-of-time",
     "title": "时间的证据 Evidence of Time",
     "url": "https://tellpop.pages.dev/evidence-of-time/",
     "emoji": "⏳"
   },
   {
+    "number": 11,
     "id": "gravity-planet",
     "title": "Gravity Planet",
     "url": "https://tellpop.pages.dev/gravity-planet/",
     "emoji": "🪐"
   },
   {
+    "number": 12,
     "id": "harbor-of-halia",
     "title": "Harbor of Halia",
     "url": "https://tellpop.pages.dev/harbor-of-halia/",
     "emoji": "⚓"
   },
   {
+    "number": 13,
     "id": "help-me",
     "title": "帮帮我！",
     "url": "https://tellpop.pages.dev/help-me/",
     "emoji": "🆘"
   },
   {
+    "number": 14,
     "id": "hidden-black-hole-hunt",
     "title": "Hidden Black Hole Hunt",
     "url": "https://tellpop.pages.dev/hidden-black-hole-hunt/",
     "emoji": "🌌"
   },
   {
+    "number": 15,
     "id": "ink-and-treason",
     "title": "Ink and Treason",
     "url": "https://tellpop.pages.dev/ink-and-treason/",
     "emoji": "🖋️"
   },
   {
+    "number": 16,
     "id": "little-engineers-workshop",
     "title": "Little Engineers Workshop",
     "url": "https://tellpop.pages.dev/little-engineers-workshop/",
     "emoji": "🛠️"
   },
   {
+    "number": 17,
     "id": "love-spectrum",
     "title": "Love Spectrum",
     "url": "https://tellpop.pages.dev/love-spectrum/",
     "emoji": "❤️"
   },
   {
-    "id": "maker-space",
-    "title": "Maker Space 创客空间",
-    "url": "https://tellpop.pages.dev/maker-space/",
-    "emoji": "🪞",
-    "image": "assets/makerspace-game.png",
-    "players": "1 player"
-  },
-  {
+    "number": 18,
     "id": "open-sesame",
     "title": "芝麻开门",
     "url": "https://tellpop.pages.dev/open-sesame/",
     "emoji": "🔑"
   },
   {
+    "number": 19,
     "id": "other-eyes",
     "title": "Other Eyes",
     "url": "https://tellpop.pages.dev/other-eyes/",
     "emoji": "👀"
   },
   {
+    "number": 20,
     "id": "pandas-family",
     "title": "Panda's Family",
     "url": "https://tellpop.pages.dev/pandas-family/",
     "emoji": "🐼"
   },
   {
+    "number": 21,
     "id": "phoneme-piano",
     "title": "音素钢琴 /a/",
     "url": "https://tellpop.pages.dev/phoneme-piano/",
     "emoji": "🎹"
   },
   {
+    "number": 22,
     "id": "phoneme-zoo",
     "title": "音素动物园",
     "url": "https://tellpop.pages.dev/phoneme-zoo/",
     "emoji": "🦁"
   },
   {
+    "number": 23,
     "id": "pip-and-friends",
     "title": "Pip 和朋友们",
     "url": "https://tellpop.pages.dev/pip-and-friends/",
     "emoji": "🧑‍🤝‍🧑"
   },
   {
+    "number": 24,
     "id": "pip-day-1",
     "title": "Pip 第 1 天",
     "url": "https://tellpop.pages.dev/pip-day-1/",
     "emoji": "🗓️"
   },
   {
+    "number": 25,
     "id": "pip-fire-station",
     "title": "Pip's Fire Station",
     "url": "https://tellpop.pages.dev/pip-fire-station/",
     "emoji": "🚒"
   },
   {
+    "number": 26,
     "id": "pipe-park",
     "title": "管道乐园",
     "url": "https://tellpop.pages.dev/pipe-park/",
     "emoji": "🧩"
   },
   {
+    "number": 27,
     "id": "platypus-gene-lab",
     "title": "鸭嘴兽基因工坊",
     "url": "https://tellpop.pages.dev/platypus-gene-lab/",
     "emoji": "🦆"
   },
   {
+    "number": 28,
     "id": "puff-island-post",
     "title": "Puff Island Post",
     "url": "https://tellpop.pages.dev/puff-island-post/",
     "emoji": "📫"
   },
   {
+    "number": 29,
     "id": "rain-with-alice",
     "title": "Rain with Alice",
     "url": "https://tellpop.pages.dev/rain-with-alice/",
     "emoji": "🌧️"
   },
   {
+    "number": 30,
     "id": "rainbow-lab",
     "title": "Rainbow Lab",
     "url": "https://tellpop.pages.dev/rainbow-lab/",
     "emoji": "🌈"
   },
   {
+    "number": 31,
     "id": "snuggle-questions",
     "title": "Snuggle Questions",
     "url": "https://tellpop.pages.dev/snuggle-questions/",
     "emoji": "💬"
   },
   {
+    "number": 32,
     "id": "the-brut-continued",
     "title": "The Brut, Continued",
     "url": "https://tellpop.pages.dev/the-brut-continued/",
     "emoji": "📖"
   },
   {
+    "number": 33,
     "id": "tower-talk",
     "title": "Tower Talk",
     "url": "https://tellpop.pages.dev/tower-talk/",
     "emoji": "🗼"
   },
   {
+    "number": 34,
     "id": "what-is-religion",
     "title": "What Is Religion",
     "url": "https://tellpop.pages.dev/what-is-religion/",
     "emoji": "🌍"
   },
   {
+    "number": 35,
     "id": "who-am-i-mirror",
     "title": "我是谁 小镜子",
     "url": "https://tellpop.pages.dev/who-am-i-mirror/",
     "emoji": "🪞"
   },
   {
+    "number": 36,
     "id": "who-sits-where",
     "title": "Who Sits Where",
     "url": "https://tellpop.pages.dev/who-sits-where/",
     "emoji": "🪑"
   },
   {
+    "number": 37,
     "id": "whos-in-the-dark",
     "title": "Who's in the Dark?",
     "url": "https://tellpop.pages.dev/whos-in-the-dark/",
