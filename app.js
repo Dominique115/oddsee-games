@@ -6,9 +6,14 @@ const gameGrid = document.getElementById("gameGrid");
 const search = document.getElementById("gameSearch");
 search.addEventListener("input", renderGames);
 
+function matchesCategory(game, category) {
+  if (category === "all") return true;
+  if (category === "tested") return game.userTested === true;
+  return game.topics?.includes(category) ?? false;
+}
+
 function getCategoryCount(categoryId) {
-  if (categoryId === "all") return GAMES.length;
-  return GAMES.filter((game) => game.userTested === true).length;
+  return GAMES.filter((game) => matchesCategory(game, categoryId)).length;
 }
 
 function renderTabs() {
@@ -120,10 +125,10 @@ function renderGames() {
   const query = search.value.trim().toLowerCase().split(/\s+/);
   const filteredGames = GAMES.filter((game) => {
     if (/^#?\d+$/.test(search.value.trim())) {
-      return (activeCategory === "all" || game.userTested === true) && game.number === Number(search.value.trim().replace("#", ""));
+      return matchesCategory(game, activeCategory) && game.number === Number(search.value.trim().replace("#", ""));
     }
     const terms = [game.title, game.id.replaceAll("-", " "), game.keywords || ""].join(" ").toLowerCase();
-    return (activeCategory === "all" || game.userTested === true) && query.every((word) => terms.includes(word));
+    return matchesCategory(game, activeCategory) && query.every((word) => terms.includes(word));
   });
 
   gameGrid.replaceChildren();
