@@ -2,6 +2,12 @@
 const CATEGORIES = [
   { id: "all", label: "All", icon: "✨" },
   { id: "tested", label: "User tested", icon: "✓" },
+  { id: "science", label: "Natural Science", icon: "🔬" },
+  { id: "math", label: "Mathematical Logic", icon: "🧩" },
+  { id: "social", label: "Social Learning", icon: "🤝" },
+  { id: "story", label: "Storytelling", icon: "📖" },
+  { id: "emotion", label: "Emotional Learning", icon: "💛" },
+  { id: "literacy", label: "Literacy Learning", icon: "📚" },
 ];
 
 // Numbers are permanent. Assign the next unused number when adding a game.
@@ -15,7 +21,10 @@ const GAMES = [
     "keywords": "厨房 cooking cook food restaurant",
     "image": "assets/pip-kitchen.png",
     "players": "1–2 players",
-    "userTested": true
+    "userTested": true,
+    "topics": [
+      "social"
+    ]
   },
   {
     "number": 2,
@@ -25,7 +34,10 @@ const GAMES = [
     "emoji": "🪞",
     "image": "assets/makerspace-game.png",
     "players": "1 player",
-    "keywords": "创客空间 makerspace"
+    "keywords": "创客空间 makerspace",
+    "topics": [
+      "math"
+    ]
   },
   {
     "number": 3,
@@ -33,7 +45,10 @@ const GAMES = [
     "title": "Atom Blocks",
     "url": "https://tellpop.pages.dev/atom-blocks/",
     "emoji": "⚛️",
-    "image": "assets/atom-blocks.jpg"
+    "image": "assets/atom-blocks.jpg",
+    "topics": [
+      "science"
+    ]
   },
   {
     "number": 4,
@@ -41,7 +56,10 @@ const GAMES = [
     "title": "Black Hole Detective",
     "url": "https://tellpop.pages.dev/black-hole-detective/",
     "emoji": "🔭",
-    "image": "assets/black-hole-detective.jpg"
+    "image": "assets/black-hole-detective.jpg",
+    "topics": [
+      "science"
+    ]
   },
   {
     "number": 5,
@@ -49,7 +67,10 @@ const GAMES = [
     "title": "粉笔跳房子",
     "url": "https://tellpop.pages.dev/chalk-hopscotch/",
     "emoji": "🖍️",
-    "image": "assets/chalk-hopscotch.jpg"
+    "image": "assets/chalk-hopscotch.jpg",
+    "topics": [
+      "math"
+    ]
   },
   {
     "number": 6,
@@ -57,7 +78,10 @@ const GAMES = [
     "title": "Chord Moods",
     "url": "https://tellpop.pages.dev/chord-moods/",
     "emoji": "🎵",
-    "image": "assets/chord-moods.jpg"
+    "image": "assets/chord-moods.jpg",
+    "topics": [
+      "emotion"
+    ]
   },
   {
     "number": 7,
@@ -65,7 +89,10 @@ const GAMES = [
     "title": "Code with Bolt",
     "url": "https://tellpop.pages.dev/code-with-bolt/",
     "emoji": "🤖",
-    "image": "assets/code-with-bolt.jpg"
+    "image": "assets/code-with-bolt.jpg",
+    "topics": [
+      "math"
+    ]
   },
   {
     "number": 8,
@@ -73,7 +100,10 @@ const GAMES = [
     "title": "Coin & Dice World Tour",
     "url": "https://tellpop.pages.dev/coin-and-dice-world-tour/",
     "emoji": "🎲",
-    "image": "assets/coin-and-dice-world-tour.jpg"
+    "image": "assets/coin-and-dice-world-tour.jpg",
+    "topics": [
+      "math"
+    ]
   },
   {
     "number": 9,
@@ -81,7 +111,11 @@ const GAMES = [
     "title": "Eight Arcminutes",
     "url": "https://tellpop.pages.dev/eight-arcminutes/",
     "emoji": "🔭",
-    "image": "assets/eight-arcminutes.jpg"
+    "image": "assets/eight-arcminutes.jpg",
+    "topics": [
+      "science",
+      "math"
+    ]
   },
   {
     "number": 10,
@@ -89,7 +123,10 @@ const GAMES = [
     "title": "时间的证据 Evidence of Time",
     "url": "https://tellpop.pages.dev/evidence-of-time/",
     "emoji": "⏳",
-    "image": "assets/evidence-of-time.jpg"
+    "image": "assets/evidence-of-time.jpg",
+    "topics": [
+      "science"
+    ]
   },
   {
     "number": 11,
@@ -97,7 +134,10 @@ const GAMES = [
     "title": "Gravity Planet",
     "url": "https://tellpop.pages.dev/gravity-planet/",
     "emoji": "🪐",
-    "image": "assets/gravity-planet.jpg"
+    "image": "assets/gravity-planet.jpg",
+    "topics": [
+      "science"
+    ]
   },
   {
     "number": 12,
@@ -105,7 +145,11 @@ const GAMES = [
     "title": "Harbor of Halia",
     "url": "https://tellpop.pages.dev/harbor-of-halia/",
     "emoji": "⚓",
-    "image": "assets/harbor-of-halia.jpg"
+    "image": "assets/harbor-of-halia.jpg",
+    "topics": [
+      "social",
+      "story"
+    ]
   },
   {
     "number": 13,
@@ -113,7 +157,11 @@ const GAMES = [
     "title": "帮帮我！",
     "url": "https://tellpop.pages.dev/help-me/",
     "emoji": "🆘",
-    "image": "assets/help-me.jpg"
+    "image": "assets/help-me.jpg",
+    "topics": [
+      "social",
+      "emotion"
+    ]
   },
   {
     "number": 14,
@@ -121,7 +169,10 @@ const GAMES = [
     "title": "Hidden Black Hole Hunt",
     "url": "https://tellpop.pages.dev/hidden-black-hole-hunt/",
     "emoji": "🌌",
-    "image": "assets/hidden-black-hole-hunt.jpg"
+    "image": "assets/hidden-black-hole-hunt.jpg",
+    "topics": [
+      "science"
+    ]
   },
   {
     "number": 15,
@@ -129,7 +180,11 @@ const GAMES = [
     "title": "Ink and Treason",
     "url": "https://tellpop.pages.dev/ink-and-treason/",
     "emoji": "🖋️",
-    "image": "assets/ink-and-treason.jpg"
+    "image": "assets/ink-and-treason.jpg",
+    "topics": [
+      "story",
+      "literacy"
+    ]
   },
   {
     "number": 16,
@@ -137,7 +192,10 @@ const GAMES = [
     "title": "Little Engineers Workshop",
     "url": "https://tellpop.pages.dev/little-engineers-workshop/",
     "emoji": "🛠️",
-    "image": "assets/little-engineers-workshop.jpg"
+    "image": "assets/little-engineers-workshop.jpg",
+    "topics": [
+      "math"
+    ]
   },
   {
     "number": 17,
@@ -145,7 +203,10 @@ const GAMES = [
     "title": "Love Spectrum",
     "url": "https://tellpop.pages.dev/love-spectrum/",
     "emoji": "❤️",
-    "image": "assets/love-spectrum.jpg"
+    "image": "assets/love-spectrum.jpg",
+    "topics": [
+      "emotion"
+    ]
   },
   {
     "number": 18,
@@ -153,7 +214,11 @@ const GAMES = [
     "title": "芝麻开门",
     "url": "https://tellpop.pages.dev/open-sesame/",
     "emoji": "🔑",
-    "image": "assets/open-sesame.jpg"
+    "image": "assets/open-sesame.jpg",
+    "topics": [
+      "story",
+      "literacy"
+    ]
   },
   {
     "number": 19,
@@ -161,7 +226,11 @@ const GAMES = [
     "title": "Other Eyes",
     "url": "https://tellpop.pages.dev/other-eyes/",
     "emoji": "👀",
-    "image": "assets/other-eyes.jpg"
+    "image": "assets/other-eyes.jpg",
+    "topics": [
+      "social",
+      "emotion"
+    ]
   },
   {
     "number": 20,
@@ -169,7 +238,10 @@ const GAMES = [
     "title": "Panda's Family",
     "url": "https://tellpop.pages.dev/pandas-family/",
     "emoji": "🐼",
-    "image": "assets/pandas-family.jpg"
+    "image": "assets/pandas-family.jpg",
+    "topics": [
+      "social"
+    ]
   },
   {
     "number": 21,
@@ -177,7 +249,10 @@ const GAMES = [
     "title": "音素钢琴 /a/",
     "url": "https://tellpop.pages.dev/phoneme-piano/",
     "emoji": "🎹",
-    "image": "assets/phoneme-piano.jpg"
+    "image": "assets/phoneme-piano.jpg",
+    "topics": [
+      "literacy"
+    ]
   },
   {
     "number": 22,
@@ -185,7 +260,10 @@ const GAMES = [
     "title": "音素动物园",
     "url": "https://tellpop.pages.dev/phoneme-zoo/",
     "emoji": "🦁",
-    "image": "assets/phoneme-zoo.jpg"
+    "image": "assets/phoneme-zoo.jpg",
+    "topics": [
+      "literacy"
+    ]
   },
   {
     "number": 23,
@@ -193,7 +271,11 @@ const GAMES = [
     "title": "Pip 和朋友们",
     "url": "https://tellpop.pages.dev/pip-and-friends/",
     "emoji": "🧑‍🤝‍🧑",
-    "image": "assets/pip-and-friends.jpg"
+    "image": "assets/pip-and-friends.jpg",
+    "topics": [
+      "social",
+      "story"
+    ]
   },
   {
     "number": 24,
@@ -201,7 +283,11 @@ const GAMES = [
     "title": "Pip 第 1 天",
     "url": "https://tellpop.pages.dev/pip-day-1/",
     "emoji": "🗓️",
-    "image": "assets/pip-day-1.jpg"
+    "image": "assets/pip-day-1.jpg",
+    "topics": [
+      "social",
+      "story"
+    ]
   },
   {
     "number": 25,
@@ -209,7 +295,10 @@ const GAMES = [
     "title": "Pip's Fire Station",
     "url": "https://tellpop.pages.dev/pip-fire-station/",
     "emoji": "🚒",
-    "image": "assets/pip-fire-station.jpg"
+    "image": "assets/pip-fire-station.jpg",
+    "topics": [
+      "social"
+    ]
   },
   {
     "number": 26,
@@ -217,7 +306,11 @@ const GAMES = [
     "title": "管道乐园",
     "url": "https://tellpop.pages.dev/pipe-park/",
     "emoji": "🧩",
-    "image": "assets/pipe-park.jpg"
+    "image": "assets/pipe-park.jpg",
+    "topics": [
+      "science",
+      "math"
+    ]
   },
   {
     "number": 27,
@@ -225,7 +318,10 @@ const GAMES = [
     "title": "鸭嘴兽基因工坊",
     "url": "https://tellpop.pages.dev/platypus-gene-lab/",
     "emoji": "🦆",
-    "image": "assets/platypus-gene-lab.jpg"
+    "image": "assets/platypus-gene-lab.jpg",
+    "topics": [
+      "science"
+    ]
   },
   {
     "number": 28,
@@ -233,7 +329,12 @@ const GAMES = [
     "title": "Puff Island Post",
     "url": "https://tellpop.pages.dev/puff-island-post/",
     "emoji": "📫",
-    "image": "assets/puff-island-post.jpg"
+    "image": "assets/puff-island-post.jpg",
+    "topics": [
+      "social",
+      "story",
+      "literacy"
+    ]
   },
   {
     "number": 29,
@@ -241,7 +342,10 @@ const GAMES = [
     "title": "Rain with Alice",
     "url": "https://tellpop.pages.dev/rain-with-alice/",
     "emoji": "🌧️",
-    "image": "assets/rain-with-alice.jpg"
+    "image": "assets/rain-with-alice.jpg",
+    "topics": [
+      "science"
+    ]
   },
   {
     "number": 30,
@@ -249,7 +353,10 @@ const GAMES = [
     "title": "Rainbow Lab",
     "url": "https://tellpop.pages.dev/rainbow-lab/",
     "emoji": "🌈",
-    "image": "assets/rainbow-lab.jpg"
+    "image": "assets/rainbow-lab.jpg",
+    "topics": [
+      "science"
+    ]
   },
   {
     "number": 31,
@@ -257,7 +364,11 @@ const GAMES = [
     "title": "Snuggle Questions",
     "url": "https://tellpop.pages.dev/snuggle-questions/",
     "emoji": "💬",
-    "image": "assets/snuggle-questions.jpg"
+    "image": "assets/snuggle-questions.jpg",
+    "topics": [
+      "social",
+      "emotion"
+    ]
   },
   {
     "number": 32,
@@ -265,7 +376,11 @@ const GAMES = [
     "title": "The Brut, Continued",
     "url": "https://tellpop.pages.dev/the-brut-continued/",
     "emoji": "📖",
-    "image": "assets/the-brut-continued.jpg"
+    "image": "assets/the-brut-continued.jpg",
+    "topics": [
+      "story",
+      "literacy"
+    ]
   },
   {
     "number": 33,
@@ -273,7 +388,10 @@ const GAMES = [
     "title": "Tower Talk",
     "url": "https://tellpop.pages.dev/tower-talk/",
     "emoji": "🗼",
-    "image": "assets/tower-talk.jpg"
+    "image": "assets/tower-talk.jpg",
+    "topics": [
+      "social"
+    ]
   },
   {
     "number": 34,
@@ -281,7 +399,10 @@ const GAMES = [
     "title": "What Is Religion",
     "url": "https://tellpop.pages.dev/what-is-religion/",
     "emoji": "🌍",
-    "image": "assets/what-is-religion.jpg"
+    "image": "assets/what-is-religion.jpg",
+    "topics": [
+      "social"
+    ]
   },
   {
     "number": 35,
@@ -289,7 +410,10 @@ const GAMES = [
     "title": "我是谁 小镜子",
     "url": "https://tellpop.pages.dev/who-am-i-mirror/",
     "emoji": "🪞",
-    "image": "assets/who-am-i-mirror.jpg"
+    "image": "assets/who-am-i-mirror.jpg",
+    "topics": [
+      "emotion"
+    ]
   },
   {
     "number": 36,
@@ -297,7 +421,11 @@ const GAMES = [
     "title": "Who Sits Where",
     "url": "https://tellpop.pages.dev/who-sits-where/",
     "emoji": "🪑",
-    "image": "assets/who-sits-where.jpg"
+    "image": "assets/who-sits-where.jpg",
+    "topics": [
+      "math",
+      "social"
+    ]
   },
   {
     "number": 37,
@@ -305,6 +433,9 @@ const GAMES = [
     "title": "Who's in the Dark?",
     "url": "https://tellpop.pages.dev/whos-in-the-dark/",
     "emoji": "🔦",
-    "image": "assets/whos-in-the-dark.jpg"
+    "image": "assets/whos-in-the-dark.jpg",
+    "topics": [
+      "emotion"
+    ]
   }
 ];
